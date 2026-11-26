@@ -1,0 +1,1 @@
+These pages are made from `docs/guide` in the [Life Is code](https://github.com/LConthehub/lifeis). A change made here is written over on the next update. Questions: [https://lifeis.living](https://lifeis.living).
